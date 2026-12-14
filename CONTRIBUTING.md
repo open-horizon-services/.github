@@ -16,7 +16,7 @@ If your question concerns the code of a project, then you should create a [new i
 
 You can also join open-horizon chat channel on element and then ask your question(s) in the relevant channel of our [Element workspace](https://chat.lfx.linuxfoundation.org/#/welcome).
 
-You can also checkout our [documentation website](https://open-horizon.github.io/) for better understanding of open-horizon projects.
+You can also checkout our [documentation website](https://open-horizon.github.io/docs/) for better understanding of open-horizon projects.
 
 ## How to Contribute Code?
 
